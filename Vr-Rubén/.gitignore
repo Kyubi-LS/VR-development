@@ -1,0 +1,15 @@
+# Unity
+Vr-Rubén/[Ll]ibrary/
+Vr-Rubén/[Tt]emp/
+Vr-Rubén/[Oo]bj/
+Vr-Rubén/[Bb]uild/
+Vr-Rubén/[Bb]uilds/
+Vr-Rubén/[Ll]ogs/
+Vr-Rubén/[Uu]ser[Ss]ettings/
+Vr-Rubén/[Mm]emoryCaptures/
+Vr-Rubén/[Rr]ecordings/
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
